@@ -34,6 +34,8 @@ BDEPEND="
 "
 
 src_prepare() {
+	eapply "${FILESDIR}/${PN}-1.23.2-don-t-hide-symbols-in-object-files.patch"
+
 	# The Python build requires ONNX to be static,
 	# so we build the shared library separately
 	cmake_src_prepare
